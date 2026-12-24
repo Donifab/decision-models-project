@@ -1,0 +1,37 @@
+# Data
+data/
+*.csv
+*.parquet
+*.xlsx
+*.xls
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environments
+.venv/
+.venv312/
+
+# Models
+models/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.pkl
+*.joblib
+
+# Private settings
+.env
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+notebooks/checkpoints/
+
+# Logs
+*.log
